@@ -35,7 +35,7 @@
 ## 联系我
 
 - [BiliBili](https://space.bilibili.com/512316998)
-- [Telegram](https://t.me/IamFurinaMoe)
+- [Telegram](https://t.me/takanashi_hoshino_pmbot)
 - QQ: 2560467728
 
 <div align="center">
